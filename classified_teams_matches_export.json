@@ -1,0 +1,776 @@
+{
+  "window": {
+    "start": "2025-09-22",
+    "end": "2026-07-19",
+    "today": "2026-03-25"
+  },
+  "teams": {
+    "México": {
+      "recent": [
+        {
+          "id": "match_021",
+          "homeTeam": "México",
+          "awayTeam": "Islandia",
+          "homeIcon": "mx",
+          "awayIcon": "is",
+          "status": "finished",
+          "date": "25 de febrero 2026",
+          "time": "21:00 (ET) / 18:00 (PT)",
+          "venue": "Estadio Corregidora, Querétaro",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 4,
+          "awayScore": 0
+        },
+        {
+          "id": "match_017",
+          "homeTeam": "México",
+          "awayTeam": "Ecuador",
+          "homeIcon": "mx",
+          "awayIcon": "ec",
+          "status": "finished",
+          "date": "14 de octubre 2025",
+          "time": "22:30 (ET)",
+          "venue": "Estadio Akron, Guadalajara",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 1,
+          "awayScore": 1
+        },
+        {
+          "id": "match_014",
+          "homeTeam": "México",
+          "awayTeam": "Colombia",
+          "homeIcon": "mx",
+          "awayIcon": "co",
+          "status": "finished",
+          "date": "11 de octubre 2025",
+          "time": "21:00 (ET)",
+          "venue": "AT&T Stadium, Arlington",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 0,
+          "awayScore": 4
+        }
+      ],
+      "upcoming": [
+        {
+          "id": "match_035",
+          "homeTeam": "México",
+          "awayTeam": "Portugal",
+          "homeIcon": "mx",
+          "awayIcon": "pt",
+          "status": "scheduled",
+          "date": "28 de marzo 2026",
+          "time": "19:00 (hora centro México)",
+          "venue": "Estadio Banorte (Azteca), Ciudad de México",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "match_044",
+          "homeTeam": "México",
+          "awayTeam": "Bélgica",
+          "homeIcon": "mx",
+          "awayIcon": "be",
+          "status": "scheduled",
+          "date": "31 de marzo 2026",
+          "time": "20:00 (CT)",
+          "venue": "Soldier Field, Chicago",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Sudáfrica": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Corea del Sur": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Canadá": {
+      "recent": [
+        {
+          "id": "match_018",
+          "homeTeam": "Colombia",
+          "awayTeam": "Canadá",
+          "homeIcon": "co",
+          "awayIcon": "ca",
+          "status": "finished",
+          "date": "14 de octubre 2025",
+          "time": "20:30 (ET)",
+          "venue": "Sports Illustrated Stadium, Harrison, Nueva Jersey",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 0,
+          "awayScore": 0
+        }
+      ],
+      "upcoming": [
+        {
+          "id": "match_037",
+          "homeTeam": "Canadá",
+          "awayTeam": "Islandia",
+          "homeIcon": "ca",
+          "awayIcon": "is",
+          "status": "scheduled",
+          "date": "28 de marzo 2026",
+          "time": "13:00 (ET)",
+          "venue": "BMO Field, Toronto",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "match_046",
+          "homeTeam": "Canadá",
+          "awayTeam": "Túnez",
+          "homeIcon": "ca",
+          "awayIcon": "tn",
+          "status": "scheduled",
+          "date": "31 de marzo 2026",
+          "time": "19:30 (ET)",
+          "venue": "BMO Field, Toronto",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Catar": {
+      "recent": [
+        {
+          "id": "match_015",
+          "homeTeam": "Catar",
+          "awayTeam": "UAE",
+          "homeIcon": "qa",
+          "awayIcon": "ae",
+          "status": "finished",
+          "date": "14 de octubre 2025",
+          "time": "20:00 (UTC+3)",
+          "venue": "Estadio Jassim bin Hamad, Rayán",
+          "phase": "qualifiers",
+          "groupId": "afc",
+          "matchday": 3,
+          "qualifier": "Copa Mundial 2026 – AFC cuarta ronda (Grupo A)",
+          "homeScore": 2,
+          "awayScore": 1
+        },
+        {
+          "id": "match_010",
+          "homeTeam": "Omán",
+          "awayTeam": "Catar",
+          "homeIcon": "om",
+          "awayIcon": "qa",
+          "status": "finished",
+          "date": "8 de octubre 2025",
+          "time": "18:00 (UTC+3)",
+          "venue": "Estadio Jassim bin Hamad, Rayán",
+          "phase": "qualifiers",
+          "groupId": "afc",
+          "matchday": 1,
+          "qualifier": "Copa Mundial 2026 – AFC cuarta ronda (Grupo A)",
+          "homeScore": 0,
+          "awayScore": 0
+        }
+      ],
+      "upcoming": []
+    },
+    "Suiza": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_048",
+          "homeTeam": "Suiza",
+          "awayTeam": "Alemania",
+          "homeIcon": "ch",
+          "awayIcon": "de",
+          "status": "scheduled",
+          "date": "27 de marzo 2026",
+          "time": "3:45 PM",
+          "venue": "Basel (Por confirmar)",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Brasil": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_032",
+          "homeTeam": "Brasil",
+          "awayTeam": "Francia",
+          "homeIcon": "br",
+          "awayIcon": "fr",
+          "status": "scheduled",
+          "date": "26 de marzo 2026",
+          "time": "16:00 (ET)",
+          "venue": "Gillette Stadium, Foxborough",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Marruecos": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_034",
+          "homeTeam": "Marruecos",
+          "awayTeam": "Ecuador",
+          "homeIcon": "ma",
+          "awayIcon": "ec",
+          "status": "scheduled",
+          "date": "27 de marzo 2026",
+          "time": "21:15 (hora local Madrid)",
+          "venue": "Riyadh Air Metropolitano, Madrid",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Haití": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Escocia": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Estados Unidos": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_036",
+          "homeTeam": "Estados Unidos",
+          "awayTeam": "Bélgica",
+          "homeIcon": "us",
+          "awayIcon": "be",
+          "status": "scheduled",
+          "date": "28 de marzo 2026",
+          "time": "15:30 (ET)",
+          "venue": "Mercedes-Benz Stadium, Atlanta",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "match_045",
+          "homeTeam": "Estados Unidos",
+          "awayTeam": "Portugal",
+          "homeIcon": "us",
+          "awayIcon": "pt",
+          "status": "scheduled",
+          "date": "31 de marzo 2026",
+          "time": "19:00 (ET)",
+          "venue": "Mercedes-Benz Stadium, Atlanta",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Paraguay": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Australia": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Alemania": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_048",
+          "homeTeam": "Suiza",
+          "awayTeam": "Alemania",
+          "homeIcon": "ch",
+          "awayIcon": "de",
+          "status": "scheduled",
+          "date": "27 de marzo 2026",
+          "time": "3:45 PM",
+          "venue": "Basel (Por confirmar)",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "match_049",
+          "homeTeam": "Alemania",
+          "awayTeam": "Ghana",
+          "homeIcon": "de",
+          "awayIcon": "gh",
+          "status": "scheduled",
+          "date": "30 de marzo 2026",
+          "time": "2:45 PM",
+          "venue": "Stuttgart (Por confirmar)",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Curazao": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Costa de Marfil": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Ecuador": {
+      "recent": [
+        {
+          "id": "match_017",
+          "homeTeam": "México",
+          "awayTeam": "Ecuador",
+          "homeIcon": "mx",
+          "awayIcon": "ec",
+          "status": "finished",
+          "date": "14 de octubre 2025",
+          "time": "22:30 (ET)",
+          "venue": "Estadio Akron, Guadalajara",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 1,
+          "awayScore": 1
+        }
+      ],
+      "upcoming": [
+        {
+          "id": "match_034",
+          "homeTeam": "Marruecos",
+          "awayTeam": "Ecuador",
+          "homeIcon": "ma",
+          "awayIcon": "ec",
+          "status": "scheduled",
+          "date": "27 de marzo 2026",
+          "time": "21:15 (hora local Madrid)",
+          "venue": "Riyadh Air Metropolitano, Madrid",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "match_047",
+          "homeTeam": "Países Bajos",
+          "awayTeam": "Ecuador",
+          "homeIcon": "nl",
+          "awayIcon": "ec",
+          "status": "scheduled",
+          "date": "31 de marzo 2026",
+          "time": "20:45 (CET)",
+          "venue": "Philips Stadion, Eindhoven",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Países Bajos": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_047",
+          "homeTeam": "Países Bajos",
+          "awayTeam": "Ecuador",
+          "homeIcon": "nl",
+          "awayIcon": "ec",
+          "status": "scheduled",
+          "date": "31 de marzo 2026",
+          "time": "20:45 (CET)",
+          "venue": "Philips Stadion, Eindhoven",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Japón": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Túnez": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_046",
+          "homeTeam": "Canadá",
+          "awayTeam": "Túnez",
+          "homeIcon": "ca",
+          "awayIcon": "tn",
+          "status": "scheduled",
+          "date": "31 de marzo 2026",
+          "time": "19:30 (ET)",
+          "venue": "BMO Field, Toronto",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Bélgica": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_036",
+          "homeTeam": "Estados Unidos",
+          "awayTeam": "Bélgica",
+          "homeIcon": "us",
+          "awayIcon": "be",
+          "status": "scheduled",
+          "date": "28 de marzo 2026",
+          "time": "15:30 (ET)",
+          "venue": "Mercedes-Benz Stadium, Atlanta",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "match_044",
+          "homeTeam": "México",
+          "awayTeam": "Bélgica",
+          "homeIcon": "mx",
+          "awayIcon": "be",
+          "status": "scheduled",
+          "date": "31 de marzo 2026",
+          "time": "20:00 (CT)",
+          "venue": "Soldier Field, Chicago",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Egipto": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Irán": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Nueva Zelanda": {
+      "recent": [
+        {
+          "id": "match_019",
+          "homeTeam": "Colombia",
+          "awayTeam": "Nueva Zelanda",
+          "homeIcon": "co",
+          "awayIcon": "nz",
+          "status": "finished",
+          "date": "16 de noviembre 2025",
+          "time": "11:30 (ET)",
+          "venue": "Chase Stadium, Fort Lauderdale",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 2,
+          "awayScore": 1
+        }
+      ],
+      "upcoming": []
+    },
+    "España": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Cabo Verde": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Arabia Saudí": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Uruguay": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Francia": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_032",
+          "homeTeam": "Brasil",
+          "awayTeam": "Francia",
+          "homeIcon": "br",
+          "awayIcon": "fr",
+          "status": "scheduled",
+          "date": "26 de marzo 2026",
+          "time": "16:00 (ET)",
+          "venue": "Gillette Stadium, Foxborough",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Senegal": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Noruega": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Argentina": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Argelia": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Austria": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Jordania": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_033",
+          "homeTeam": "Jordania",
+          "awayTeam": "Costa Rica",
+          "homeIcon": "jo",
+          "awayIcon": "cr",
+          "status": "scheduled",
+          "date": "27 de marzo 2026",
+          "time": "20:00 (hora local)",
+          "venue": "Turquía (sede por confirmar)",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Portugal": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_035",
+          "homeTeam": "México",
+          "awayTeam": "Portugal",
+          "homeIcon": "mx",
+          "awayIcon": "pt",
+          "status": "scheduled",
+          "date": "28 de marzo 2026",
+          "time": "19:00 (hora centro México)",
+          "venue": "Estadio Banorte (Azteca), Ciudad de México",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "match_045",
+          "homeTeam": "Estados Unidos",
+          "awayTeam": "Portugal",
+          "homeIcon": "us",
+          "awayIcon": "pt",
+          "status": "scheduled",
+          "date": "31 de marzo 2026",
+          "time": "19:00 (ET)",
+          "venue": "Mercedes-Benz Stadium, Atlanta",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Uzbekistán": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Colombia": {
+      "recent": [
+        {
+          "id": "match_020",
+          "homeTeam": "Colombia",
+          "awayTeam": "Nigeria",
+          "homeIcon": "co",
+          "awayIcon": "ng",
+          "status": "scheduled",
+          "date": "18 de noviembre 2025",
+          "time": "Por confirmar",
+          "venue": "Citi Field, Nueva York",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional (reprogramación pendiente)",
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "match_019",
+          "homeTeam": "Colombia",
+          "awayTeam": "Nueva Zelanda",
+          "homeIcon": "co",
+          "awayIcon": "nz",
+          "status": "finished",
+          "date": "16 de noviembre 2025",
+          "time": "11:30 (ET)",
+          "venue": "Chase Stadium, Fort Lauderdale",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 2,
+          "awayScore": 1
+        },
+        {
+          "id": "match_018",
+          "homeTeam": "Colombia",
+          "awayTeam": "Canadá",
+          "homeIcon": "co",
+          "awayIcon": "ca",
+          "status": "finished",
+          "date": "14 de octubre 2025",
+          "time": "20:30 (ET)",
+          "venue": "Sports Illustrated Stadium, Harrison, Nueva Jersey",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 0,
+          "awayScore": 0
+        },
+        {
+          "id": "match_014",
+          "homeTeam": "México",
+          "awayTeam": "Colombia",
+          "homeIcon": "mx",
+          "awayIcon": "co",
+          "status": "finished",
+          "date": "11 de octubre 2025",
+          "time": "21:00 (ET)",
+          "venue": "AT&T Stadium, Arlington",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": 0,
+          "awayScore": 4
+        }
+      ],
+      "upcoming": []
+    },
+    "Inglaterra": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Croacia": {
+      "recent": [],
+      "upcoming": []
+    },
+    "Ghana": {
+      "recent": [],
+      "upcoming": [
+        {
+          "id": "match_049",
+          "homeTeam": "Alemania",
+          "awayTeam": "Ghana",
+          "homeIcon": "de",
+          "awayIcon": "gh",
+          "status": "scheduled",
+          "date": "30 de marzo 2026",
+          "time": "2:45 PM",
+          "venue": "Stuttgart (Por confirmar)",
+          "phase": "friendly",
+          "groupId": "amistoso",
+          "matchday": null,
+          "qualifier": "Amistoso internacional",
+          "homeScore": null,
+          "awayScore": null
+        }
+      ]
+    },
+    "Panamá": {
+      "recent": [],
+      "upcoming": []
+    }
+  }
+}

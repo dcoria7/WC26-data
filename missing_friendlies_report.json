@@ -1,0 +1,222 @@
+{
+  "range": "Mar-Jun 2026",
+  "missing_count": 36,
+  "missing": [
+    {
+      "date": "1 de junio 2026",
+      "homeOrTeamA": "Austria",
+      "awayOrTeamB": "Túnez",
+      "espnGameId": 401856597
+    },
+    {
+      "date": "1 de junio 2026",
+      "homeOrTeamA": "Canadá",
+      "awayOrTeamB": "Uzbekistán",
+      "espnGameId": 401853575
+    },
+    {
+      "date": "2 de junio 2026",
+      "homeOrTeamA": "Croacia",
+      "awayOrTeamB": "Bélgica",
+      "espnGameId": 401856361
+    },
+    {
+      "date": "22 de mayo 2026",
+      "homeOrTeamA": "México",
+      "awayOrTeamB": "Ghana",
+      "espnGameId": 401861774
+    },
+    {
+      "date": "26 de marzo 2026",
+      "homeOrTeamA": "Colombia",
+      "awayOrTeamB": "Croacia",
+      "espnGameId": 401847048
+    },
+    {
+      "date": "27 de marzo 2026",
+      "homeOrTeamA": "Arabia Saudí",
+      "awayOrTeamB": "Egipto",
+      "espnGameId": 401854539
+    },
+    {
+      "date": "27 de marzo 2026",
+      "homeOrTeamA": "Austria",
+      "awayOrTeamB": "Ghana",
+      "espnGameId": 401856593
+    },
+    {
+      "date": "27 de marzo 2026",
+      "homeOrTeamA": "Inglaterra",
+      "awayOrTeamB": "Uruguay",
+      "espnGameId": 762553
+    },
+    {
+      "date": "27 de marzo 2026",
+      "homeOrTeamA": "Países Bajos",
+      "awayOrTeamB": "Noruega",
+      "espnGameId": 762549
+    },
+    {
+      "date": "27 de marzo 2026",
+      "homeOrTeamA": "Sudáfrica",
+      "awayOrTeamB": "Panamá",
+      "espnGameId": 401860541
+    },
+    {
+      "date": "28 de marzo 2026",
+      "homeOrTeamA": "Corea del Sur",
+      "awayOrTeamB": "Costa de Marfil",
+      "espnGameId": 401860779
+    },
+    {
+      "date": "28 de marzo 2026",
+      "homeOrTeamA": "Escocia",
+      "awayOrTeamB": "Japón",
+      "espnGameId": 401856618
+    },
+    {
+      "date": "28 de marzo 2026",
+      "homeOrTeamA": "Haití",
+      "awayOrTeamB": "Túnez",
+      "espnGameId": 401856640
+    },
+    {
+      "date": "29 de marzo 2026",
+      "homeOrTeamA": "Colombia",
+      "awayOrTeamB": "Francia",
+      "espnGameId": 762453
+    },
+    {
+      "date": "3 de junio 2026",
+      "homeOrTeamA": "Países Bajos",
+      "awayOrTeamB": "Argelia",
+      "espnGameId": 401863500
+    },
+    {
+      "date": "30 de mayo 2026",
+      "homeOrTeamA": "Escocia",
+      "awayOrTeamB": "Curazao",
+      "espnGameId": 401856621
+    },
+    {
+      "date": "30 de mayo 2026",
+      "homeOrTeamA": "México",
+      "awayOrTeamB": "Australia",
+      "espnGameId": 401861775
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Argelia",
+      "awayOrTeamB": "Uruguay",
+      "espnGameId": 401862321
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Australia",
+      "awayOrTeamB": "Curazao",
+      "espnGameId": 401856595
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Austria",
+      "awayOrTeamB": "Corea del Sur",
+      "espnGameId": 401856596
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Brasil",
+      "awayOrTeamB": "Croacia",
+      "espnGameId": 401843261
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Escocia",
+      "awayOrTeamB": "Costa de Marfil",
+      "espnGameId": 401859485
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "España",
+      "awayOrTeamB": "Egipto",
+      "espnGameId": 401851847
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Inglaterra",
+      "awayOrTeamB": "Japón",
+      "espnGameId": 762554
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Marruecos",
+      "awayOrTeamB": "Paraguay",
+      "espnGameId": 401860937
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Noruega",
+      "awayOrTeamB": "Suiza",
+      "espnGameId": 762552
+    },
+    {
+      "date": "31 de marzo 2026",
+      "homeOrTeamA": "Sudáfrica",
+      "awayOrTeamB": "Panamá",
+      "espnGameId": 401860542
+    },
+    {
+      "date": "31 de mayo 2026",
+      "homeOrTeamA": "Brasil",
+      "awayOrTeamB": "Panamá",
+      "espnGameId": 401864003
+    },
+    {
+      "date": "31 de mayo 2026",
+      "homeOrTeamA": "Estados Unidos",
+      "awayOrTeamB": "Senegal",
+      "espnGameId": 762592
+    },
+    {
+      "date": "31 de mayo 2026",
+      "homeOrTeamA": "Suiza",
+      "awayOrTeamB": "Jordania",
+      "espnGameId": 401862319
+    },
+    {
+      "date": "4 de junio 2026",
+      "homeOrTeamA": "Francia",
+      "awayOrTeamB": "Costa de Marfil",
+      "espnGameId": 401864934
+    },
+    {
+      "date": "6 de junio 2026",
+      "homeOrTeamA": "Brasil",
+      "awayOrTeamB": "Egipto",
+      "espnGameId": 401861998
+    },
+    {
+      "date": "6 de junio 2026",
+      "homeOrTeamA": "Bélgica",
+      "awayOrTeamB": "Túnez",
+      "espnGameId": 401856622
+    },
+    {
+      "date": "6 de junio 2026",
+      "homeOrTeamA": "Estados Unidos",
+      "awayOrTeamB": "Alemania",
+      "espnGameId": 762260
+    },
+    {
+      "date": "6 de junio 2026",
+      "homeOrTeamA": "Inglaterra",
+      "awayOrTeamB": "Nueva Zelanda",
+      "espnGameId": 401860828
+    },
+    {
+      "date": "7 de junio 2026",
+      "homeOrTeamA": "Jordania",
+      "awayOrTeamB": "Colombia",
+      "espnGameId": 401862320
+    }
+  ]
+}

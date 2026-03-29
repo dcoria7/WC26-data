@@ -1,0 +1,339 @@
+{
+  "info": {
+    "name": "API-Sports Collection",
+    "description": "Colección para consultar países y jugadores usando API-Sports",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "https://v3.football.api-sports.io",
+      "type": "string"
+    },
+    {
+      "key": "api_key",
+      "value": "0aa481ea049393b551e6548428b1815a",
+      "type": "string",
+      "description": "Tu API Key de API-Sports"
+    }
+  ],
+  "item": [
+    {
+      "name": "Países",
+      "item": [
+        {
+          "name": "Obtener todos los países",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/countries",
+              "host": ["{{base_url}}"],
+              "path": ["countries"]
+            },
+            "description": "Obtiene la lista completa de países disponibles"
+          }
+        },
+        {
+          "name": "Buscar país específico",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/countries?name=Spain",
+              "host": ["{{base_url}}"],
+              "path": ["countries"],
+              "query": [
+                {
+                  "key": "name",
+                  "value": "Spain",
+                  "description": "Nombre del país a buscar"
+                }
+              ]
+            },
+            "description": "Busca un país específico por nombre"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jugadores",
+      "item": [
+        {
+          "name": "Buscar jugadores por nombre",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/players?search=Messi&page=1",
+              "host": ["{{base_url}}"],
+              "path": ["players"],
+              "query": [
+                {
+                  "key": "search",
+                  "value": "Messi",
+                  "description": "Nombre del jugador a buscar"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "description": "Número de página"
+                }
+              ]
+            },
+            "description": "Busca jugadores por nombre"
+          }
+        },
+        {
+          "name": "Jugadores por equipo",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/players?team=541&season=2023",
+              "host": ["{{base_url}}"],
+              "path": ["players"],
+              "query": [
+                {
+                  "key": "team",
+                  "value": "541",
+                  "description": "ID del equipo (ej: 541 = Real Madrid)"
+                },
+                {
+                  "key": "season",
+                  "value": "2023",
+                  "description": "Temporada"
+                }
+              ]
+            },
+            "description": "Obtiene jugadores de un equipo específico en una temporada"
+          }
+        },
+        {
+          "name": "Jugadores por liga y temporada",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/players?league=140&season=2023&page=1",
+              "host": ["{{base_url}}"],
+              "path": ["players"],
+              "query": [
+                {
+                  "key": "league",
+                  "value": "140",
+                  "description": "ID de la liga (ej: 140 = La Liga)"
+                },
+                {
+                  "key": "season",
+                  "value": "2023",
+                  "description": "Temporada"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "description": "Número de página"
+                }
+              ]
+            },
+            "description": "Obtiene jugadores de una liga específica en una temporada"
+          }
+        },
+        {
+          "name": "Estadísticas de jugador específico",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/players?id=154&season=2023",
+              "host": ["{{base_url}}"],
+              "path": ["players"],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "154",
+                  "description": "ID del jugador"
+                },
+                {
+                  "key": "season",
+                  "value": "2023",
+                  "description": "Temporada"
+                }
+              ]
+            },
+            "description": "Obtiene estadísticas detalladas de un jugador específico"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Equipos",
+      "item": [
+        {
+          "name": "Equipos por país",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/teams?country=Spain",
+              "host": ["{{base_url}}"],
+              "path": ["teams"],
+              "query": [
+                {
+                  "key": "country",
+                  "value": "Spain",
+                  "description": "Nombre del país"
+                }
+              ]
+            },
+            "description": "Obtiene equipos de un país específico"
+          }
+        },
+        {
+          "name": "Buscar equipo por nombre",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/teams?search=Real Madrid",
+              "host": ["{{base_url}}"],
+              "path": ["teams"],
+              "query": [
+                {
+                  "key": "search",
+                  "value": "Real Madrid",
+                  "description": "Nombre del equipo a buscar"
+                }
+              ]
+            },
+            "description": "Busca equipos por nombre"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ligas",
+      "item": [
+        {
+          "name": "Ligas por país",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{api_key}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "v3.football.api-sports.io",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/leagues?country=Spain",
+              "host": ["{{base_url}}"],
+              "path": ["leagues"],
+              "query": [
+                {
+                  "key": "country",
+                  "value": "Spain",
+                  "description": "Nombre del país"
+                }
+              ]
+            },
+            "description": "Obtiene ligas de un país específico"
+          }
+        }
+      ]
+    }
+  ]
+}

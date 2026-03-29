@@ -1,0 +1,640 @@
+{
+  "all_groups": {
+    "group_j": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "ar",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Argentina"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "dz",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Argelia"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "at",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Austria"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "jo",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Jordania"
+        }
+      ],
+      "name": "Grupo J"
+    },
+    "group_h": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "es",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "España"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "cv",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Cabo Verde"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "sa",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Arabia Saudí"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "uy",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Uruguay"
+        }
+      ],
+      "name": "Grupo H"
+    },
+    "group_i": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "fr",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Francia"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "sn",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Senegal"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "tbd",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Ganador FIFA PO2"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "no",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Noruega"
+        }
+      ],
+      "name": "Grupo I"
+    },
+    "group_l": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "gb-eng",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Inglaterra"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "hr",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Croacia"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "gh",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Ghana"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "pa",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Panamá"
+        }
+      ],
+      "name": "Grupo L"
+    },
+    "group_k": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "pt",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Portugal"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "tbd",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Ganador FIFA PO1"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "uz",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Uzbekistán"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "co",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Colombia"
+        }
+      ],
+      "name": "Grupo K"
+    },
+    "group_f": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "nl",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Países Bajos"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "jp",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Japón"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "tbd",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Ganador rep. UEFA B"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "tn",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Túnez"
+        }
+      ],
+      "name": "Grupo F"
+    },
+    "group_c": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "br",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Brasil"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "ma",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Marruecos"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "ht",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Haití"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "gb-sct",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Escocia"
+        }
+      ],
+      "name": "Grupo C"
+    },
+    "group_b": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "ca",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Canadá"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "tbd",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Ganador rep. UEFA A"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "qa",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Catar"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "ch",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Suiza"
+        }
+      ],
+      "name": "Grupo B"
+    },
+    "group_d": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "us",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Estados Unidos"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "py",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Paraguay"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "au",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Australia"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "tbd",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Ganador rep. UEFA C"
+        }
+      ],
+      "name": "Grupo D"
+    },
+    "group_e": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "de",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Alemania"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "cw",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Curazao"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "ci",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Costa de Marfil"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "ec",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Ecuador"
+        }
+      ],
+      "name": "Grupo E"
+    },
+    "group_a": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "mx",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "México"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "za",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Sudáfrica"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "kr",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Corea del Sur"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "tbd",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Ganador rep. UEFA D"
+        }
+      ],
+      "name": "Grupo A"
+    },
+    "group_g": {
+      "teams": [
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "be",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Bélgica"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "eg",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Egipto"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "ir",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Irán"
+        },
+        {
+          "goals_for": 0,
+          "points": 0,
+          "icon": "nz",
+          "drawn": 0,
+          "goals_against": 0,
+          "played": 0,
+          "won": 0,
+          "goal_difference": 0,
+          "lost": 0,
+          "name": "Nueva Zelanda"
+        }
+      ],
+      "name": "Grupo G"
+    }
+  }
+}

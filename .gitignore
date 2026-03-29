@@ -1,0 +1,29 @@
+# Firebase / GCP service accounts (never commit)
+copa-mundial-2026-44fff-firebase.json
+*-firebase-adminsdk*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+firebase_env/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Next.js (admin-dashboard)
+admin-dashboard/node_modules/
+admin-dashboard/.next/
+admin-dashboard/out/
+admin-dashboard/build/
+admin-dashboard/.vercel
+admin-dashboard/.env*
+admin-dashboard/*.tsbuildinfo
+admin-dashboard/next-env.d.ts
+
+# Optional: large/regenerated caches (uncomment if you don't want them in git)
+# espn_cache/
